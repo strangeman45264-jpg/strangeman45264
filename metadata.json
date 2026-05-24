@@ -1,0 +1,6 @@
+{
+  "name": "Vieron",
+  "description": "Next-generation humanoid AI robot assistant that talks naturally, understands images, and shows realistic animated emotional expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
